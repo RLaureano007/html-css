@@ -1,0 +1,36 @@
+.imagem{
+    width: 15%;
+    height: 50%;
+    border: 10px solid black;
+}
+h3{
+    color: black;
+ 
+}
+h1{
+    color: black;
+    
+}nav{
+    background-color: black;
+    text-align: center;
+    padding: 10px;
+    color: white;
+}nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}nav ul li{
+    display: inline;
+    margin-right: 20px;
+}nav ul li a{
+    color: white;
+    text-decoration: none;
+} header{
+    background-color: white;
+}nav ul li a:hover{
+    color: rgb(112, 112, 112);
+}
+img:hover{
+    transform: rotate(3660000000000000000000000000deg);
+    transition:  transform 50.0s ease;
+}
